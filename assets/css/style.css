@@ -400,3 +400,15 @@ html[dir="rtl"] .password-container input {
     background: rgba(79, 70, 229, 0.1);
     color: #4f46e5;
 }
+
+/* RTL Mode Support for Auth Pages Top Toggles Bar */
+html[dir="rtl"] .auth-toggles {
+    justify-content: flex-start !important;
+}
+
+@media (min-width: 1024px) {
+    html[dir="rtl"] .auth-toggles {
+        right: auto !important;
+        left: 2rem !important;
+    }
+}
