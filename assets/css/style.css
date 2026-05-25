@@ -4,7 +4,8 @@
     --primary-indigo: #4f46e5;
     --primary-purple: #9333ea;
     --primary-cyan: #06b6d4;
-    --bg-dark: #0f172a;
+    --bg-dark: #000000;
+    --bg-alt-dark: #1c1c1c;
     --bg-light: #ffffff;
     --text-dark: #0f172a;
     --text-light: #f8fafc;
@@ -12,8 +13,41 @@
 
 /* Base Theme setup */
 html.dark body {
-    background-color: var(--bg-dark);
+    background-color: #000000 !important;
     color: var(--text-light);
+}
+
+/* ============================================================
+   DARK MODE: Pure black base + dark-grey alternate sections
+   ============================================================
+   Tailwind's dark:bg-white/5 and dark:bg-slate-50 are used
+   for alternate sections across all pages. We override them
+   here to enforce strict #000 body + #1c1c1c alt sections.
+============================================================ */
+
+/* Force alternate section backgrounds in dark mode */
+/* Tailwind CDN generates: .dark .bg-white\/5 and applies bg-slate-50 as base class */
+html.dark .bg-slate-50 {
+    background-color: var(--bg-alt-dark) !important;
+}
+
+/* Tailwind dark mode utility: .dark .\[bg-white\/5\] style classes */
+.dark .bg-white\/5 {
+    background-color: var(--bg-alt-dark) !important;
+}
+
+/* Catch-all for all sections with transition-colors (alternate section pattern) */
+html.dark section.transition-colors,
+html.dark section.bg-slate-50,
+html.dark footer.glass-card {
+    background-color: var(--bg-alt-dark) !important;
+}
+
+/* Dashboard sidebar and header in dark mode */
+html.dark #sidebar,
+html.dark #sticky-header,
+html.dark .bg-dark-800 {
+    background-color: #111111 !important;
 }
 
 html.light body {
@@ -36,11 +70,11 @@ body {
 
 /* Glassmorphism */
 .glass-card {
-    background: rgba(30, 41, 59, 0.7);
+    background: rgba(20, 20, 20, 0.75);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
 }
 
 .light .glass-card {
@@ -125,10 +159,10 @@ body {
 
 /* Gradients */
 .bg-gradient-mesh {
-    background-color: var(--bg-dark);
+    background-color: #000000;
     background-image: 
-        radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.15) 0px, transparent 50%),
-        radial-gradient(at 100% 0%, rgba(147, 51, 234, 0.15) 0px, transparent 50%);
+        radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 0%, rgba(147, 51, 234, 0.12) 0px, transparent 50%);
     background-attachment: fixed;
 }
 

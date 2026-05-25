@@ -54,8 +54,8 @@
                     <a href="about.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">About</a>
                     <a href="services.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">Services</a>
                     <a href="blog.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">Blog</a>
-                    <a href="dashboard.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">Dashboard</a>
                     <a href="contact.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">Contact</a>
+                    <a href="dashboard.html" class="nav-link nav-link-ltr text-sm font-medium hover:text-indigo-500 transition-colors">Dashboard</a>
                 </div>
 
                 <!-- Utilities & Auth -->
@@ -84,8 +84,8 @@
                 <a href="about.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">About</a>
                 <a href="services.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">Services</a>
                 <a href="blog.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">Blog</a>
-                <a href="dashboard.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">Dashboard</a>
                 <a href="contact.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">Contact</a>
+                <a href="dashboard.html" class="block px-4 py-3 rounded-xl hover:bg-indigo-500/10 text-base font-medium">Dashboard</a>
                 <div class="pt-4 border-t border-slate-200 dark:border-white/10 mt-4 flex flex-col gap-4">
                     <div class="flex items-center justify-between px-4">
                         <span class="text-sm font-medium">Appearance</span>
@@ -116,7 +116,7 @@
                     </p>
                     <div class="flex flex-wrap gap-4">
                         <a href="services.html" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-4 rounded-full font-bold transition-all shadow-xl shadow-indigo-600/20 hover:scale-105">
-                            Our Services
+                            My Services
                         </a>
                         <a href="contact.html" class="glass-card hover:bg-indigo-500/10 px-8 py-4 rounded-full font-bold transition-all border border-indigo-500/20 hover:scale-105">
                             Book a Consultation
@@ -219,7 +219,7 @@
                 <div data-aos="fade-right">
                     <h2 class="text-4xl font-bold mb-8">Performance That Drives Growth</h2>
                     <p class="text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">
-                        We monitor the metrics that matter. Our infrastructure solutions are designed to provide real-time feedback on your cluster health and deployment velocity.
+                        I monitor the metrics that matter. My infrastructure solutions are designed to provide real-time feedback on your cluster health and deployment velocity.
                     </p>
                     
                     <div class="space-y-6">
@@ -260,60 +260,168 @@
     <section class="py-24 bg-slate-50 dark:bg-white/5 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl font-bold mb-4">Our DevOps Lifecycle</h2>
+                <h2 class="text-4xl font-bold mb-4">My DevOps Lifecycle</h2>
                 <p class="text-slate-600 dark:text-slate-400">A systematic approach to infrastructure excellence.</p>
             </div>
             
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-y-32 gap-x-8 mt-24">
-                <div class="text-center group lg:col-span-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="glass-card p-10 pt-20 rounded-[2.5rem] relative border border-slate-200 dark:border-white/10 shadow-sm transition-all duration-300">
-                        <div class="w-28 h-28 rounded-3xl overflow-hidden mx-auto -mt-28 mb-8 border-4 border-white dark:border-slate-900 transition-all shadow-xl group-hover:scale-110">
-                            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&q=80&w=400&h=400" alt="Discovery" class="w-full h-full object-cover">
+            <!-- Row 1: 3 cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-4">
+
+                <!-- Card 1: Discovery -->
+                <div class="group glass-card rounded-[1.5rem] overflow-hidden border border-slate-200 dark:border-white/8 hover:border-indigo-500/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-indigo-500/10 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <!-- Top 50%: image -->
+                    <div class="h-52 overflow-hidden relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=800&h=416" alt="Discovery — server infrastructure audit" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 text-[9px] font-black uppercase tracking-widest text-white bg-indigo-600/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">Step 01</span>
+                    </div>
+                    <!-- Bottom 50%: content -->
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="w-10 h-10 bg-indigo-500/10 rounded-xl flex items-center justify-center text-indigo-400 mb-4 group-hover:bg-indigo-500/20 transition-colors">
+                            <i class="fas fa-magnifying-glass text-sm"></i>
                         </div>
-                        <h4 class="font-bold text-xl mb-3">Discovery</h4>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">Audit current infra & needs.</p>
+                        <h4 class="font-bold text-lg mb-2 text-slate-900 dark:text-white">Discovery</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Audit your current infrastructure, identify bottlenecks, and define clear transformation goals through my specialist audit.</p>
                     </div>
                 </div>
-                <div class="text-center group lg:col-span-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="glass-card p-10 pt-20 rounded-[2.5rem] relative border border-slate-200 dark:border-white/10 shadow-sm transition-all duration-300">
-                        <div class="w-28 h-28 rounded-3xl overflow-hidden mx-auto -mt-28 mb-8 border-4 border-white dark:border-slate-900 transition-all shadow-xl group-hover:scale-110">
-                            <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?auto=format&fit=crop&q=80&w=400&h=400" alt="Design" class="w-full h-full object-cover">
+
+                <!-- Card 2: Design -->
+                <div class="group glass-card rounded-[1.5rem] overflow-hidden border border-slate-200 dark:border-white/8 hover:border-cyan-500/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/10 flex flex-col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-52 overflow-hidden relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&q=80&w=800&h=416" alt="Design — infrastructure architecture planning" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 text-[9px] font-black uppercase tracking-widest text-white bg-cyan-600/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">Step 02</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="w-10 h-10 bg-cyan-500/10 rounded-xl flex items-center justify-center text-cyan-400 mb-4 group-hover:bg-cyan-500/20 transition-colors">
+                            <i class="fas fa-pen-ruler text-sm"></i>
                         </div>
-                        <h4 class="font-bold text-xl mb-3">Design</h4>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">Architecture & YAML planning.</p>
+                        <h4 class="font-bold text-lg mb-2 text-slate-900 dark:text-white">Design</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Craft scalable architecture blueprints and YAML manifests tailored to your team's workflows and compliance needs.</p>
                     </div>
                 </div>
-                <div class="text-center group lg:col-span-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="glass-card p-10 pt-20 rounded-[2.5rem] relative border border-slate-200 dark:border-white/10 shadow-sm transition-all duration-300">
-                        <div class="w-28 h-28 rounded-3xl overflow-hidden mx-auto -mt-28 mb-8 border-4 border-white dark:border-slate-900 transition-all shadow-xl group-hover:scale-110">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=400&h=400" alt="Build" class="w-full h-full object-cover">
-                        </div>
-                        <h4 class="font-bold text-xl mb-3">Build</h4>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">CI/CD & Containerization.</p>
+
+                <!-- Card 3: Build -->
+                <div class="group glass-card rounded-[1.5rem] overflow-hidden border border-slate-200 dark:border-white/8 hover:border-purple-500/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-purple-500/10 flex flex-col" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-52 overflow-hidden relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800&h=416" alt="Build — CI/CD and containerization" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 text-[9px] font-black uppercase tracking-widest text-white bg-purple-600/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">Step 03</span>
                     </div>
-                </div>
-                <div class="text-center group lg:col-span-4 lg:col-start-3" data-aos="fade-up" data-aos-delay="400">
-                    <div class="glass-card p-10 pt-20 rounded-[2.5rem] relative border border-slate-200 dark:border-white/10 shadow-sm transition-all duration-300">
-                        <div class="w-28 h-28 rounded-3xl overflow-hidden mx-auto -mt-28 mb-8 border-4 border-white dark:border-slate-900 transition-all shadow-xl group-hover:scale-110">
-                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=400&h=400" alt="Scale" class="w-full h-full object-cover">
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="w-10 h-10 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 mb-4 group-hover:bg-purple-500/20 transition-colors">
+                            <i class="fas fa-hammer text-sm"></i>
                         </div>
-                        <h4 class="font-bold text-xl mb-3">Scale</h4>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">K8s Orchestration & Tuning.</p>
-                    </div>
-                </div>
-                <div class="text-center group sm:col-span-2 lg:col-span-4" data-aos="fade-up" data-aos-delay="500">
-                    <div class="glass-card p-10 pt-20 rounded-[2.5rem] relative border border-slate-200 dark:border-white/10 shadow-sm transition-all duration-300">
-                        <div class="w-28 h-28 rounded-3xl overflow-hidden mx-auto -mt-28 mb-8 border-4 border-white dark:border-slate-900 transition-all shadow-xl group-hover:scale-110">
-                            <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=400&h=400" alt="Optimize" class="w-full h-full object-cover">
-                        </div>
-                        <h4 class="font-bold text-xl mb-3">Optimize</h4>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">Monitoring & Cost Reduction.</p>
+                        <h4 class="font-bold text-lg mb-2 text-slate-900 dark:text-white">Build</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Set up robust CI/CD pipelines and containerise every service with optimised Docker images for fast, repeatable builds.</p>
                     </div>
                 </div>
             </div>
+
+            <!-- Row 2: 2 cards — centred on desktop -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6 lg:max-w-[calc(66.666%+0.75rem)] lg:mx-auto">
+
+                <!-- Card 4: Scale -->
+                <div class="group glass-card rounded-[1.5rem] overflow-hidden border border-slate-200 dark:border-white/8 hover:border-amber-500/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-amber-500/10 flex flex-col" data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-52 overflow-hidden relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800&h=416" alt="Scale — Kubernetes orchestration" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 text-[9px] font-black uppercase tracking-widest text-white bg-amber-600/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">Step 04</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="w-10 h-10 bg-amber-500/10 rounded-xl flex items-center justify-center text-amber-400 mb-4 group-hover:bg-amber-500/20 transition-colors">
+                            <i class="fas fa-server text-sm"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-slate-900 dark:text-white">Scale</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Deploy and fine-tune Kubernetes clusters with HPA, VPA, and autoscaling rules that handle any traffic surge.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5: Optimize -->
+                <div class="group glass-card rounded-[1.5rem] overflow-hidden border border-slate-200 dark:border-white/8 hover:border-green-500/40 transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-green-500/10 flex flex-col" data-aos="fade-up" data-aos-delay="500">
+                    <div class="h-52 overflow-hidden relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800&h=416" alt="Optimize — monitoring and cost reduction" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                        <span class="absolute top-4 left-4 text-[9px] font-black uppercase tracking-widest text-white bg-green-700/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/20">Step 05</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-400 mb-4 group-hover:bg-green-500/20 transition-colors">
+                            <i class="fas fa-chart-line text-sm"></i>
+                        </div>
+                        <h4 class="font-bold text-lg mb-2 text-slate-900 dark:text-white">Optimize</h4>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">Continuously monitor cluster health, reduce cloud spend, and drive performance improvements with data-driven insights.</p>
+                    </div>
+                </div>
+
+            </div>
             
-            <div class="mt-20" data-aos="zoom-in">
-                <img src="assets/images/workflow.png" alt="Workflow Visual" class="rounded-[3rem] shadow-2xl border border-white/10 w-full object-cover h-[400px]">
+            <!-- DevOps Pipeline Flow Diagram -->
+            <div class="mt-20" data-aos="fade-up">
+                <div class="glass-card rounded-[2.5rem] border border-white/10 p-8 md:p-12 overflow-x-auto">
+                    <div class="flex flex-col md:flex-row items-center justify-between gap-4 min-w-[640px]">
+                        <!-- Step 1: Plan -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center text-indigo-400 shadow-lg shadow-indigo-500/10">
+                                <i class="fas fa-drafting-compass text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Plan</span>
+                        </div>
+                        <!-- Arrow -->
+                        <div class="flex-shrink-0 text-indigo-500/40 text-2xl rotate-90 md:rotate-0"><i class="fas fa-chevron-right"></i></div>
+                        <!-- Step 2: Code -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shadow-lg shadow-cyan-500/10">
+                                <i class="fas fa-code text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Code</span>
+                        </div>
+                        <!-- Arrow -->
+                        <div class="flex-shrink-0 text-indigo-500/40 text-2xl rotate-90 md:rotate-0"><i class="fas fa-chevron-right"></i></div>
+                        <!-- Step 3: Build -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 shadow-lg shadow-purple-500/10">
+                                <i class="fas fa-hammer text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Build</span>
+                        </div>
+                        <!-- Arrow -->
+                        <div class="flex-shrink-0 text-indigo-500/40 text-2xl rotate-90 md:rotate-0"><i class="fas fa-chevron-right"></i></div>
+                        <!-- Step 4: Test -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shadow-lg shadow-amber-500/10">
+                                <i class="fas fa-vials text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Test</span>
+                        </div>
+                        <!-- Arrow -->
+                        <div class="flex-shrink-0 text-indigo-500/40 text-2xl rotate-90 md:rotate-0"><i class="fas fa-chevron-right"></i></div>
+                        <!-- Step 5: Deploy -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-green-500/15 border border-green-500/30 flex items-center justify-center text-green-400 shadow-lg shadow-green-500/10">
+                                <i class="fas fa-rocket text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Deploy</span>
+                        </div>
+                        <!-- Arrow -->
+                        <div class="flex-shrink-0 text-indigo-500/40 text-2xl rotate-90 md:rotate-0"><i class="fas fa-chevron-right"></i></div>
+                        <!-- Step 6: Monitor -->
+                        <div class="flex flex-col items-center gap-3 flex-1">
+                            <div class="w-16 h-16 rounded-2xl bg-pink-500/15 border border-pink-500/30 flex items-center justify-center text-pink-400 shadow-lg shadow-pink-500/10">
+                                <i class="fas fa-chart-line text-2xl"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-slate-500">Monitor</span>
+                        </div>
+                    </div>
+                    <!-- Continuous loop label -->
+                    <div class="mt-8 flex items-center justify-center gap-3">
+                        <div class="h-px flex-1 bg-gradient-to-r from-transparent via-indigo-500/30 to-transparent"></div>
+                        <span class="text-[10px] font-black uppercase tracking-[0.2em] text-indigo-400 flex items-center gap-2 px-4 py-2 rounded-full border border-indigo-500/20 bg-indigo-500/5">
+                            <i class="fas fa-sync-alt text-xs animate-spin" style="animation-duration:4s;"></i>
+                            Continuous Integration &amp; Delivery Loop
+                        </span>
+                        <div class="h-px flex-1 bg-gradient-to-l from-transparent via-indigo-500/30 to-transparent"></div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -369,7 +477,7 @@
                         </div>
                         <div class="glass-card p-10 rounded-[2.5rem] text-center border border-indigo-500/10 hover-lift shadow-sm">
                             <p class="text-5xl font-bold text-pink-500 mb-3">24/7</p>
-                            <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest">Expert Support</p>
+                            <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest">Direct Support</p>
                         </div>
                     </div>
                 </div>
@@ -388,7 +496,7 @@
                 <div class="relative z-10">
                     <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold mb-8 leading-tight">Ready to Modernize Your <span class="hidden md:inline"><br></span><span class="text-cyan-300">Infrastructure?</span></h2>
                     <p class="text-indigo-100 text-base sm:text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
-                        Join 50+ engineering teams that have scaled their operations with our Kubernetes and DevOps expertise.
+                        Join 50+ engineering teams that have scaled their operations with my Kubernetes and DevOps expertise.
                     </p>
                     <div class="flex flex-wrap justify-center gap-4 sm:gap-6">
                         <a href="contact.html" class="bg-white text-indigo-600 px-6 py-3 sm:px-10 sm:py-4 rounded-full font-bold text-xs sm:text-lg hover:scale-105 transition-all shadow-xl whitespace-nowrap">Book a Strategy Call</a>
@@ -411,7 +519,7 @@
                         <span class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white transition-colors">KubeScale</span>
                     </div>
                     <p class="text-slate-600 dark:text-slate-400 max-w-sm mb-10 leading-relaxed text-sm">
-                        Empowering engineering teams to build, deploy, and scale with confidence using cloud-native technologies and automation.
+                        Helping engineering teams build, deploy, and scale with confidence using cloud-native technologies and automation.
                     </p>
                     <div class="flex gap-4">
                         <a href="#" class="w-10 h-10 glass-card rounded-full flex items-center justify-center hover:bg-indigo-600 hover:text-white transition-all border border-indigo-500/10">
@@ -438,9 +546,9 @@
                 </div>
                 
                 <div>
-                    <h4 class="font-bold mb-8 text-slate-900 dark:text-white uppercase text-[10px] tracking-widest">Company</h4>
+                    <h4 class="font-bold mb-8 text-slate-900 dark:text-white uppercase text-[10px] tracking-widest">Info</h4>
                     <ul class="space-y-4 text-slate-600 dark:text-slate-400 text-sm font-medium">
-                        <li><a href="about.html" class="hover:text-indigo-600 transition-colors">About Us</a></li>
+                        <li><a href="about.html" class="hover:text-indigo-600 transition-colors">About Me</a></li>
                         <li><a href="case-studies.html" class="hover:text-indigo-600 transition-colors">Case Studies</a></li>
                         <li><a href="blog.html" class="hover:text-indigo-600 transition-colors">Insights</a></li>
                         <li><a href="contact.html" class="hover:text-indigo-600 transition-colors">Contact</a></li>
