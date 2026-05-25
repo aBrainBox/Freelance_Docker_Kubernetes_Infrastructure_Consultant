@@ -363,6 +363,17 @@ img {
     color: #64748b;
 }
 
+/* RTL Mode Support for Password Toggle */
+html[dir="rtl"] .password-toggle {
+    right: auto !important;
+    left: 1.25rem !important;
+}
+
+html[dir="rtl"] .password-container input {
+    padding-right: 1.5rem !important;
+    padding-left: 3.5rem !important;
+}
+
 /* Social Buttons */
 .social-btn {
     width: 3.5rem;

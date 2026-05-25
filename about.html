@@ -81,6 +81,9 @@
         </div>
     </nav>
 
+    <!-- Main Content Wrapper to prevent mobile overflow from AOS animations -->
+    <div class="overflow-hidden w-full relative">
+
     <!-- Hero Section -->
     <header class="relative always-dark pt-48 pb-32 overflow-hidden bg-slate-900">
         <!-- Background Image with Overlay -->
@@ -101,7 +104,7 @@
             <div class="grid lg:grid-cols-2 gap-20 items-center">
                 <div data-aos="fade-right" class="relative max-w-lg mx-auto lg:ml-0">
                     <img src="assets/images/consultant.png" alt="Infrastructure Consultant" class="rounded-[2.5rem] shadow-2xl border border-white/10 w-full object-cover aspect-[4/5]">
-                    <div class="absolute -bottom-6 -right-6 glass-card p-6 rounded-2xl border border-indigo-500/20 hidden md:block animate-float">
+                    <div class="absolute bottom-4 right-4 md:-bottom-6 md:-right-6 z-20 glass-card p-6 rounded-2xl border border-indigo-500/20 animate-float">
                         <p class="text-2xl font-bold text-indigo-600 dark:text-white">10+</p>
                         <p class="text-[8px] text-slate-500 uppercase font-bold tracking-widest">Years Experience</p>
                     </div>
@@ -110,13 +113,13 @@
                     <h2 class="text-4xl font-bold mb-10">A Decade of <span class="text-cyan-600 dark:text-cyan-400">Cloud Excellence</span></h2>
                     <p class="text-slate-600 dark:text-slate-400 mb-8 leading-relaxed text-lg">My journey began in the early days of containerization. From the first Docker release to the dominance of Kubernetes, I've been at the forefront of the infrastructure revolution.</p>
                     <p class="text-slate-600 dark:text-slate-400 mb-10 leading-relaxed text-lg">I believe that infrastructure shouldn't be a bottleneck—it should be a competitive advantage. That's why I focus on automation, security, and scalability for every client I serve.</p>
-                    <div class="grid grid-cols-2 gap-8">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
                         <div class="flex items-center gap-5">
-                            <div class="w-14 h-14 bg-indigo-500/10 rounded-2xl flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold text-lg border border-indigo-500/10">10+</div>
+                            <div class="w-14 h-14 bg-indigo-500/10 rounded-2xl flex items-center justify-center text-indigo-600 dark:text-indigo-400 font-bold text-lg border border-indigo-500/10 shrink-0">10+</div>
                             <span class="text-slate-700 dark:text-white font-bold">Years of DevOps</span>
                         </div>
                         <div class="flex items-center gap-5">
-                            <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center text-purple-600 dark:text-purple-400 font-bold text-lg border border-indigo-500/10">CKA</div>
+                            <div class="w-14 h-14 bg-purple-500/10 rounded-2xl flex items-center justify-center text-purple-600 dark:text-purple-400 font-bold text-lg border border-indigo-500/10 shrink-0">CKA</div>
                             <span class="text-slate-700 dark:text-white font-bold">Certified K8s Admin</span>
                         </div>
                     </div>
@@ -129,7 +132,7 @@
     <section class="py-24 bg-slate-50 dark:bg-white/5 transition-colors">
         <div class="max-w-7xl mx-auto px-4 lg:px-8 text-center">
             <h2 class="text-4xl font-bold mb-20">My Tech Stack</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6">
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 gap-4 md:gap-6">
                 <!-- Skill 1 -->
                 <div class="glass-card p-6 rounded-2xl hover-lift border border-indigo-500/5 shadow-sm">
                     <i class="fab fa-docker text-4xl text-cyan-500 mb-4"></i>
@@ -227,7 +230,7 @@
                 <div class="absolute bottom-0 left-0 w-64 h-64 bg-cyan-400/10 blur-3xl -ml-20 -mb-20"></div>
 
                 <div class="relative z-10">
-                    <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold mb-8 leading-tight">Ready to Modernize Your <span class="hidden md:inline"><br></span><span class="text-cyan-300">Infrastructure?</span></h2>
+                    <h2 class="text-2xl sm:text-3xl md:text-5xl font-bold mb-8 leading-tight">Ready to Modernize Your <span class="hidden lg:inline"><br></span><span class="text-cyan-300">Infrastructure?</span></h2>
                     <p class="text-indigo-100 text-base sm:text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
                         Join 50+ engineering teams that have scaled their operations with my Kubernetes and DevOps expertise.
                     </p>
@@ -313,6 +316,7 @@
             <i class="fas fa-arrow-up"></i>
         </button>
     </footer>
+    </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>AOS.init();</script>

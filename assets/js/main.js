@@ -189,4 +189,29 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // Toggle Switch Logic for Preferences
+    const toggleSwitches = document.querySelectorAll('.toggle-switch');
+    toggleSwitches.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+            const dot = toggle.querySelector('.toggle-dot');
+            if (toggle.classList.contains('bg-indigo-600')) {
+                // Change to Inactive
+                toggle.classList.remove('bg-indigo-600');
+                toggle.classList.add('bg-slate-200', 'dark:bg-white/10');
+                if (dot) {
+                    dot.classList.remove('end-1');
+                    dot.classList.add('start-1');
+                }
+            } else {
+                // Change to Active
+                toggle.classList.add('bg-indigo-600');
+                toggle.classList.remove('bg-slate-200', 'dark:bg-white/10');
+                if (dot) {
+                    dot.classList.remove('start-1');
+                    dot.classList.add('end-1');
+                }
+            }
+        });
+    });
 });
